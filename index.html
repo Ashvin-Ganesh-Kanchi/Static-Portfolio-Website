@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ashvin Ganesh — Data Science &amp; Web Portfolio</title>
+  <meta name="description" content="Editorial portfolio of Ashvin Ganesh — 4th-year Integrated M.Sc. Data Science student at Amrita Vishwa Vidyapeetham, Coimbatore." />
+  <meta name="author" content="Ashvin Ganesh" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+  <!-- Editorial Font Pairing: Fraunces + Plus Jakarta Sans + IBM Plex Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Line -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Ashvin Ganesh home">
+        <span class="brand-name">Ashvin <em>Ganesh</em></span>
+        <span class="brand-loc mono">/ CHN</span>
+      </a>
+
+      <nav class="nav-links mono" aria-label="Primary navigation">
+        <a href="#profile">Profile</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#background">Background</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle mono" id="themeToggle" aria-label="Toggle light or dark theme" title="Switch theme">
+          <span class="theme-icon icon-moon" aria-hidden="true">☾</span>
+          <span class="theme-icon icon-sun" aria-hidden="true">☀</span>
+          <span class="theme-label">Theme</span>
+        </button>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer mono" id="mobileDrawer" aria-hidden="true">
+      <a href="#profile">01 · Profile</a>
+      <a href="#projects">02 · Selected Projects</a>
+      <a href="#skills">03 · Technical Skills</a>
+      <a href="#background">04 · Education &amp; Certifications</a>
+      <a href="#contact">05 · Contact</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Editorial Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-top-meta mono reveal">
+          <span class="availability"><i class="dot"></i> OPEN TO INTERNSHIPS</span>
+          <span>DATA SCIENCE &amp; WEB DEVELOPMENT</span>
+          <span>COHORT 2023–2028</span>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-left reveal">
+            <h1 class="hero-title">
+              Ashvin <em>Ganesh</em><span class="title-period">.</span>
+            </h1>
+            <p class="hero-lead">
+              Data Science student with evolving skills in <strong>Python</strong>, <strong>SQL</strong>,
+              and <strong>data visualization</strong>—eager to apply analytical thinking through
+              internships in data science and web development.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">View Selected Work <span aria-hidden="true">↓</span></a>
+              <a href="#contact" class="btn btn-outline">Get in Touch</a>
+            </div>
+          </div>
+
+          <!-- Editorial Profile Dossier Card -->
+          <aside class="dossier reveal" aria-label="Profile quick facts">
+            <div class="dossier-head mono">
+              <span>INDEX CARD</span>
+              <span>NO. 001</span>
+            </div>
+            <dl class="dossier-list">
+              <div>
+                <dt class="mono">DEGREE</dt>
+                <dd>Integrated M.Sc. Data Science (4th Year)</dd>
+              </div>
+              <div>
+                <dt class="mono">INSTITUTION</dt>
+                <dd>Amrita Vishwa Vidyapeetham, Coimbatore</dd>
+              </div>
+              <div>
+                <dt class="mono">BASE</dt>
+                <dd>Chennai, India</dd>
+              </div>
+              <div>
+                <dt class="mono">DIRECT</dt>
+                <dd><a href="mailto:ashvingnsh@gmail.com">ashvingnsh@gmail.com</a></dd>
+              </div>
+              <div>
+                <dt class="mono">PHONE</dt>
+                <dd><a href="tel:+917305919650">+91 73059 19650</a></dd>
+              </div>
+            </dl>
+            <div class="dossier-foot mono">
+              <span>04 Projects</span>
+              <span>·</span>
+              <span>03 Certifications</span>
+              <span>·</span>
+              <span>12+ Tools</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Rule Strip -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track mono">
+        <span>Python</span><b>/</b><span>SQL</span><b>/</b><span>Pandas</span><b>/</b><span>NumPy</span><b>/</b>
+        <span>Matplotlib</span><b>/</b><span>Seaborn</span><b>/</b><span>Tableau</span><b>/</b>
+        <span>HTML</span><b>/</b><span>CSS</span><b>/</b><span>JavaScript</span><b>/</b>
+        <span>MySQL</span><b>/</b><span>MongoDB</span><b>/</b>
+        <span>Python</span><b>/</b><span>SQL</span><b>/</b><span>Pandas</span><b>/</b><span>NumPy</span><b>/</b>
+        <span>Matplotlib</span><b>/</b><span>Seaborn</span><b>/</b><span>Tableau</span><b>/</b>
+        <span>HTML</span><b>/</b><span>CSS</span><b>/</b><span>JavaScript</span><b>/</b>
+        <span>MySQL</span><b>/</b><span>MongoDB</span><b>/</b>
+      </div>
+    </div>
+
+    <!-- Section 01: Profile & Areas of Interest (Asymmetric Ruled Format) -->
+    <section id="profile" class="section">
+      <div class="container split-layout">
+        <div class="split-sticky reveal">
+          <p class="eyebrow mono">SECTION 01</p>
+          <h2 class="section-title">Profile &amp;<br /><em>Areas of Interest</em></h2>
+        </div>
+
+        <div class="split-body reveal">
+          <p class="editorial-copy">
+            I’m a 4th-year <strong>Integrated M.Sc. Data Science</strong> student at
+            <strong>Amrita Vishwa Vidyapeetham, Coimbatore</strong> (2023–2028), based in
+            <strong>Chennai, India</strong>. I focus on turning structured datasets into clear
+            visual narratives using Python, SQL, and modern BI tools—while building clean,
+            functional interfaces on the web.
+          </p>
+
+          <div class="ruled-list" id="interests">
+            <div class="ruled-item">
+              <span class="mono idx">i.</span>
+              <div>
+                <h3>Data Visualization &amp; Analytics</h3>
+                <p>Transforming raw metrics into clear charts, exploratory analyses, and readable reports.</p>
+              </div>
+            </div>
+            <div class="ruled-item">
+              <span class="mono idx">ii.</span>
+              <div>
+                <h3>Machine Learning &amp; Predictive Modeling</h3>
+                <p>Applying supervised ML and deep learning techniques to real-world prediction problems.</p>
+              </div>
+            </div>
+            <div class="ruled-item">
+              <span class="mono idx">iii.</span>
+              <div>
+                <h3>Web Development &amp; UI/UX Design</h3>
+                <p>Crafting thoughtful, responsive front-end interfaces with HTML, CSS, and JavaScript.</p>
+              </div>
+            </div>
+            <div class="ruled-item">
+              <span class="mono idx">iv.</span>
+              <div>
+                <h3>Database Systems</h3>
+                <p>Working with both relational (MySQL) and document-oriented (MongoDB) data stores.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 02: Alternating Horizontal Project Showcases -->
+    <section id="projects" class="section section-tinted">
+      <div class="container">
+        <div class="section-header-bar reveal">
+          <div>
+            <p class="eyebrow mono">SECTION 02</p>
+            <h2 class="section-title">Selected <em>Projects</em></h2>
+          </div>
+          <div class="filter-bar mono" role="tablist" aria-label="Filter projects">
+            <button class="filter-btn active" data-filter="all">All (4)</button>
+            <button class="filter-btn" data-filter="ml">Machine Learning</button>
+            <button class="filter-btn" data-filter="dl">Deep Learning</button>
+            <button class="filter-btn" data-filter="viz">Visualization</button>
+          </div>
+        </div>
+
+        <div class="projects-stack" id="projectsGrid">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 03: Technical Skills Ledger -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header-bar reveal">
+          <div>
+            <p class="eyebrow mono">SECTION 03</p>
+            <h2 class="section-title">Technical <em>Toolkit</em></h2>
+          </div>
+          <p class="header-note">Organized across analysis, visualization, web, and databases.</p>
+        </div>
+
+        <div class="skills-ledger reveal">
+          <div class="ledger-col">
+            <span class="mono ledger-num">01 / ANALYSIS</span>
+            <h3>Programming &amp; Data Analysis</h3>
+            <ul>
+              <li>Python</li>
+              <li>SQL</li>
+              <li>Pandas</li>
+              <li>NumPy</li>
+            </ul>
+          </div>
+          <div class="ledger-col">
+            <span class="mono ledger-num">02 / BI &amp; VIZ</span>
+            <h3>Visualization &amp; BI Tools</h3>
+            <ul>
+              <li>Matplotlib</li>
+              <li>Seaborn</li>
+              <li>Tableau</li>
+            </ul>
+          </div>
+          <div class="ledger-col">
+            <span class="mono ledger-num">03 / FRONTEND</span>
+            <h3>Web Development</h3>
+            <ul>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+          </div>
+          <div class="ledger-col">
+            <span class="mono ledger-num">04 / STORAGE</span>
+            <h3>Database Management</h3>
+            <ul>
+              <li>MySQL</li>
+              <li>MongoDB</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 04: Side-by-Side Education & Certifications -->
+    <section id="background" class="section section-tinted">
+      <div class="container dual-columns">
+        <div class="reveal">
+          <p class="eyebrow mono">SECTION 04A</p>
+          <h2 class="section-title">Education</h2>
+
+          <div class="edu-stack">
+            <article class="edu-row">
+              <div class="mono edu-year">2023–2028</div>
+              <div>
+                <span class="chip">4th Year · Ongoing</span>
+                <h3>Integrated M.Sc. Data Science</h3>
+                <p class="edu-inst">Amrita Vishwa Vidyapeetham, Coimbatore</p>
+              </div>
+            </article>
+            <article class="edu-row">
+              <div class="mono edu-year">2023</div>
+              <div>
+                <h3>XII (CBSE)</h3>
+                <p class="edu-inst">Sunshine Chennai Sr. Secondary School</p>
+              </div>
+            </article>
+            <article class="edu-row">
+              <div class="mono edu-year">2021</div>
+              <div>
+                <h3>X (CBSE)</h3>
+                <p class="edu-inst">Sunshine Chennai Sr. Secondary School</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <p class="eyebrow mono">SECTION 04B</p>
+          <h2 class="section-title">Certifications</h2>
+
+          <div class="cert-stack">
+            <article class="cert-row">
+              <span class="mono cert-num">C·01</span>
+              <div>
+                <span class="mono cert-issuer">NPTEL</span>
+                <h3>Python for Data Science</h3>
+              </div>
+            </article>
+            <article class="cert-row">
+              <span class="mono cert-num">C·02</span>
+              <div>
+                <span class="mono cert-issuer">1StopAI</span>
+                <h3>Machine Learning</h3>
+              </div>
+            </article>
+            <article class="cert-row">
+              <span class="mono cert-num">C·03</span>
+              <div>
+                <span class="mono cert-issuer">NPTEL</span>
+                <h3>Cloud Computing</h3>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 05: Full-Bleed Deep-Ink Contact Band -->
+    <section id="contact" class="contact-band">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <p class="eyebrow mono on-dark">SECTION 05 · CONTACT</p>
+          <h2 class="contact-heading">
+            Open to internships &amp; <em>thoughtful</em> collaborations.
+          </h2>
+          <p class="contact-copy">
+            Available for opportunities in data science, analytics, and web development.
+            Reach out by email or phone anytime.
+          </p>
+
+          <div class="contact-links">
+            <div class="contact-item">
+              <span class="mono c-label">EMAIL</span>
+              <a href="mailto:ashvingnsh@gmail.com">ashvingnsh@gmail.com</a>
+              <button class="copy-btn mono" data-copy="ashvingnsh@gmail.com">Copy</button>
+            </div>
+            <div class="contact-item">
+              <span class="mono c-label">PHONE</span>
+              <a href="tel:+917305919650">+91 73059 19650</a>
+              <button class="copy-btn mono" data-copy="+91 73059 19650">Copy</button>
+            </div>
+            <div class="contact-item">
+              <span class="mono c-label">LOCATION</span>
+              <span>Chennai, India</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-head mono">WRITE A MESSAGE</div>
+          <div class="field">
+            <label for="senderName" class="mono">Your Name</label>
+            <input id="senderName" type="text" placeholder="Your name or team" required />
+          </div>
+          <div class="field">
+            <label for="senderSubject" class="mono">Subject</label>
+            <input id="senderSubject" type="text" placeholder="Internship / Collaboration" required />
+          </div>
+          <div class="field">
+            <label for="senderMessage" class="mono">Message</label>
+            <textarea id="senderMessage" rows="4" placeholder="Hi Ashvin, reaching out about..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-terracotta">Compose Email →</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner mono">
+      <span>© <span id="yearNow">2026</span> ASHVIN GANESH</span>
+      <div class="footer-nav">
+        <a href="#profile">Profile</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#background">Background</a>
+      </div>
+      <span>CHENNAI, INDIA</span>
+    </div>
+  </footer>
+
+  <!-- Project Overview Modal -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
